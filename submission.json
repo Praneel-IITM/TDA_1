@@ -1,0 +1,7 @@
+{
+  "prompt": "A single cinematic scene of Earth partially covered in thick black smoke, with one half relatively clean and the other half heavily polluted. The polluted side is dark, cracked, and filled with industrial haze, while the clean side shows natural blue oceans and green land. The transition between the two sides is gradual, showing worsening environmental damage. No text, no labels, no charts, no infographic elements. Photorealistic, high detail, dramatic lighting.",
+  "model": "DALL·E 3",
+  "dataset_name": "Global CO2 Emissions Dataset",
+  "dataset_url": "https://ourworldindata.org/co2-emissions",
+  "insight": "Global CO2 emissions have steadily increased, leading to worsening environmental conditions."
+}
